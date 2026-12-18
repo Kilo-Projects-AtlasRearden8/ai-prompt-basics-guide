@@ -1,0 +1,24 @@
+{
+  "name": "ai-prompt-basics",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Beginner manual and static HTML site for writing better AI prompts. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/prompt-guide.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": [
+    "ai",
+    "prompts",
+    "beginner",
+    "guide",
+    "manual",
+    "html",
+    "docs"
+  ],
+  "author": "Asdale Dynamics, LLC"
+}

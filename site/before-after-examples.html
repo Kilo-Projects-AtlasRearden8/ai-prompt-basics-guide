@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Before &amp; After Examples — AI Prompt Basics</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #222; max-width: 820px; margin: 0 auto; padding: 24px; background: #fafafa; }
+  header { background: #1f2937; color: #fff; padding: 32px 24px; border-radius: 10px; margin-bottom: 24px; }
+  header h1 { margin: 0 0 8px; font-size: 26px; }
+  header p { margin: 0; font-size: 15px; color: #d1d5db; }
+  nav { margin-bottom: 24px; }
+  nav a { display: inline-block; margin-right: 16px; color: #2563eb; text-decoration: none; font-weight: 500; }
+  nav a:hover { text-decoration: underline; }
+  h2 { font-size: 20px; border-bottom: 2px solid #1f2937; padding-bottom: 6px; margin-top: 32px; }
+  h3 { font-size: 17px; margin-top: 24px; color: #1f2937; }
+  p { margin: 12px 0; }
+  ul, ol { margin: 12px 0 12px 24px; }
+  li { margin: 6px 0; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; margin: 20px 0; }
+  pre { background: #1f2937; color: #e5e7eb; padding: 16px; border-radius: 6px; overflow-x: auto; font-size: 14px; }
+  .example { background: #f3f4f6; border-left: 4px solid #2563eb; padding: 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
+  .example .label { font-weight: 700; font-size: 13px; color: #2563eb; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+  .why { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 12px; margin: 10px 0; border-radius: 0 6px 6px 0; font-size: 14px; }
+  .why .label { font-weight: 700; font-size: 12px; color: #1d4ed8; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e5e7eb; font-size: 13px; color: #6b7280; }
+  @media print { body { background: #fff; } .card { border: none; box-shadow: none; break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Before &amp; After Examples</h1>
+  <p>Real prompt makeovers &mdash; AI Prompt Basics by <strong>Asdale Dynamics, LLC</strong>.</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="prompt-formulas.html">Prompt Formulas</a>
+  <a href="before-after-examples.html">Before &amp; After Examples</a>
+  <a href="practice-exercises.html">Practice Exercises</a>
+</nav>
+
+<main>
+  <section>
+    <h2>See the difference a clear prompt makes</h2>
+    <p>Each example shows a vague prompt that gets a useless answer, then a fixed prompt using Role / Task / Context / Format that gets a useful answer.</p>
+
+    <div class="card">
+      <h3>1. Nursing handoff report (healthcare)</h3>
+      <div class="example">
+        <div class="label">Vague prompt</div>
+        <pre>Help me write a nursing handoff report.</pre>
+      </div>
+      <div class="example">
+        <div class="label">Fixed prompt</div>
+        <pre>You are an experienced charge nurse. Write a concise SBAR-style nursing handoff note for a medical-surgical unit. Include Situation, Background, Assessment, Recommendation. Context: post-op day 2 patient, abdominal surgery, tolerating clear liquids, pain controlled with acetaminophen, one pending urine culture, IV to be discontinued this shift. Format as a bulleted list under each SBAR heading, EHR-ready. Mark missing information with [confirm].</pre>
+      </div>
+      <div class="why">
+        <div class="label">Why it works</div>
+        Role (charge nurse) + Task (SBAR note) + Context (post-op day 2, meds, pending culture) + Format (bulleted SBAR, EHR-ready, mark unknowns). The AI now produces something usable instead of a generic template.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>2. Email to a landlord (daily life)</h3>
+      <div class="example">
+        <div class="label">Vague prompt</div>
+        <pre>Write an email to my landlord about a leak.</pre>
+      </div>
+      <div class="example">
+        <div class="label">Fixed prompt</div>
+        <pre>You are a helpful assistant who writes clear, polite tenant emails. Write a short email to a landlord reporting a leaking kitchen faucet under the sink that started yesterday evening and is dripping into the cabinet. Ask the landlord to send a plumber and confirm the repair date. Include placeholders for [tenant name], [landlord name], [address], and [phone number]. Keep it under 120 words. Format as plain text email with subject line first.</pre>
+      </div>
+      <div class="why">
+        <div class="label">Why it works</div>
+        Gives the who, what, where, when, and the ask, plus format constraints (plain text, subject line first, under 120 words, placeholders). No more filling in blank details by hand.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>3. Product description (small business)</h3>
+      <div class="example">
+        <div class="label">Vague prompt</div>
+        <pre>Write a product description for a coffee mug.</pre>
+      </div>
+      <div class="example">
+        <div class="label">Fixed prompt</div>
+        <pre>You are an e-commerce copywriter for a small handmade goods shop. Write a friendly, scannable product description for a hand-thrown ceramic coffee mug, 14 ounces, microwave and dishwasher safe, made in Indiana by a local potter. Audience: gift shoppers and coffee drinkers. Include: a short opening hook, three bullet features, a care note, and one sentence about the maker. Tone: warm and down-to-earth. Format as HTML-ready text with an h2 title and bullet list.</pre>
+      </div>
+      <div class="why">
+        <div class="label">Why it works</div>
+        Role (e-commerce copywriter), Task (description), Context (14 oz mug, Indiana maker, gift shoppers), Format (h2 title, bullet features, care note, HTML-ready). The result sells instead of just describing.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>4. Weekly plan (ADHD-friendly, low energy)</h3>
+      <div class="example">
+        <div class="label">Vague prompt</div>
+        <pre>Help me plan my week.</pre>
+      </div>
+      <div class="example">
+        <div class="label">Fixed prompt</div>
+        <pre>You are a productivity coach who specializes in low-energy and ADHD-friendly planning. Create a three-day mini weekly plan for someone with limited energy. Include only two small tasks per day, one rest block each day, and one "done is enough" permission slip. Use flexible time blocks (morning/afternoon/evening) instead of clock times. Format as a simple checklist with checkboxes and a short encouraging note at the end. Tone: gentle, warm, never condescending.</pre>
+      </div>
+      <div class="why">
+        <div class="label">Why it works</div>
+        Role (ADHD-friendly coach), Task (three-day mini plan), Context (limited energy), Format (checklist, checkboxes, two tasks per day, rest blocks, flexible times, encouraging note). Sets you up to succeed.
+      </div>
+    </div>
+
+    <h2>The pattern to memorize</h2>
+    <ol>
+      <li><strong>Role</strong> — Who should the AI be?</li>
+      <li><strong>Task</strong> — What exactly should it produce?</li>
+      <li><strong>Context</strong> — What real details does it need?</li>
+      <li><strong>Format</strong> — How should it look?</li>
+    </ol>
+    <p>Fill in all four, and the AI stops guessing and starts delivering.</p>
+
+    <p>Next: try the <a href="practice-exercises.html">Printable Practice Exercises</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Asdale Dynamics, LLC. All rights reserved.</p>
+  <p>Written by Dylan Asdale, registered nurse turned AI author. Hub: dylanasdale.github.io</p>
+</footer>
+
+</body>
+</html>

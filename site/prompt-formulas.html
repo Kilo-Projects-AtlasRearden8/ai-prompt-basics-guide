@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prompt Formulas — AI Prompt Basics</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #222; max-width: 820px; margin: 0 auto; padding: 24px; background: #fafafa; }
+  header { background: #1f2937; color: #fff; padding: 32px 24px; border-radius: 10px; margin-bottom: 24px; }
+  header h1 { margin: 0 0 8px; font-size: 26px; }
+  header p { margin: 0; font-size: 15px; color: #d1d5db; }
+  nav { margin-bottom: 24px; }
+  nav a { display: inline-block; margin-right: 16px; color: #2563eb; text-decoration: none; font-weight: 500; }
+  nav a:hover { text-decoration: underline; }
+  h2 { font-size: 20px; border-bottom: 2px solid #1f2937; padding-bottom: 6px; margin-top: 32px; }
+  h3 { font-size: 17px; margin-top: 24px; color: #1f2937; }
+  p { margin: 12px 0; }
+  ul, ol { margin: 12px 0 12px 24px; }
+  li { margin: 6px 0; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; margin: 20px 0; }
+  pre { background: #1f2937; color: #e5e7eb; padding: 16px; border-radius: 6px; overflow-x: auto; font-size: 14px; }
+  .example { background: #f3f4f6; border-left: 4px solid #2563eb; padding: 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
+  .example .label { font-weight: 700; font-size: 13px; color: #2563eb; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; }
+  th, td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; font-size: 14px; }
+  th { background: #e5e7eb; }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e5e7eb; font-size: 13px; color: #6b7280; }
+  @media print { body { background: #fff; } .card { border: none; box-shadow: none; break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Prompt Formulas</h1>
+  <p>The four-part formula: Role, Task, Context, Format &mdash; AI Prompt Basics by <strong>Asdale Dynamics, LLC</strong>.</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="prompt-formulas.html">Prompt Formulas</a>
+  <a href="before-after-examples.html">Before &amp; After Examples</a>
+  <a href="practice-exercises.html">Practice Exercises</a>
+</nav>
+
+<main>
+  <section>
+    <h2>Why prompts fail</h2>
+    <p>Most people type vague questions like "help me write a report" or "plan my week." The AI replies with something bland and off-target because it has to guess who it is, what you need, and what format you want.</p>
+    <p>The fix is a four-part prompt formula. Fill in all four parts before you hit send.</p>
+
+    <div class="card">
+      <h2>The four-part prompt formula</h2>
+      <table>
+        <tr><th>Part</th><th>Question to ask yourself</th><th>Example</th></tr>
+        <tr><td><strong>Role</strong></td><td>Who should the AI be?</td><td>"You are an experienced charge nurse."</td></tr>
+        <tr><td><strong>Task</strong></td><td>What exactly should it produce?</td><td>"Write an SBAR handoff note."</td></tr>
+        <tr><td><strong>Context</strong></td><td>What real details does it need?</td><td>"Post-op day 2, abdominal surgery, pending urine culture."</td></tr>
+        <tr><td><strong>Format</strong></td><td>How should it look?</td><td>"Bulleted list under each SBAR heading, EHR-ready."</td></tr>
+      </table>
+    </div>
+
+    <h2>How to use it</h2>
+    <ol>
+      <li><strong>Pick a role.</strong> Tell the AI who to be so it uses the right tone and expertise.</li>
+      <li><strong>Name the task.</strong> Say exactly what you want produced — a note, an email, a list, a plan.</li>
+      <li><strong>Add context.</strong> Include real details: dates, names, constraints, what you've already tried.</li>
+      <li><strong>Set the format.</strong> Say how it should look: bullets, paragraphs, HTML, checkboxes, word limit.</li>
+    </ol>
+
+    <div class="example">
+      <div class="label">Fill-in template</div>
+      <pre>You are a [ROLE]. [TASK]. Use this context: [CONTEXT]. Format the output as [FORMAT].</pre>
+    </div>
+
+    <p>Read the <a href="before-after-examples.html">Before &amp; After Examples</a> page to see the formula applied to real situations.</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Asdale Dynamics, LLC. All rights reserved.</p>
+  <p>Written by Dylan Asdale, registered nurse turned AI author. Hub: dylanasdale.github.io</p>
+</footer>
+
+</body>
+</html>
